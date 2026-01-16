@@ -1,0 +1,14 @@
+/home/vinicius-mendonca/dev/entendendo_api/exercicio_01/ExercicioUm/ExercicioUm/bin/Debug/net9.0/ExercicioUm
+/home/vinicius-mendonca/dev/entendendo_api/exercicio_01/ExercicioUm/ExercicioUm/bin/Debug/net9.0/ExercicioUm.deps.json
+/home/vinicius-mendonca/dev/entendendo_api/exercicio_01/ExercicioUm/ExercicioUm/bin/Debug/net9.0/ExercicioUm.runtimeconfig.json
+/home/vinicius-mendonca/dev/entendendo_api/exercicio_01/ExercicioUm/ExercicioUm/bin/Debug/net9.0/ExercicioUm.dll
+/home/vinicius-mendonca/dev/entendendo_api/exercicio_01/ExercicioUm/ExercicioUm/bin/Debug/net9.0/ExercicioUm.pdb
+/home/vinicius-mendonca/dev/entendendo_api/exercicio_01/ExercicioUm/ExercicioUm/obj/Debug/net9.0/ExercicioUm.GeneratedMSBuildEditorConfig.editorconfig
+/home/vinicius-mendonca/dev/entendendo_api/exercicio_01/ExercicioUm/ExercicioUm/obj/Debug/net9.0/ExercicioUm.AssemblyInfoInputs.cache
+/home/vinicius-mendonca/dev/entendendo_api/exercicio_01/ExercicioUm/ExercicioUm/obj/Debug/net9.0/ExercicioUm.AssemblyInfo.cs
+/home/vinicius-mendonca/dev/entendendo_api/exercicio_01/ExercicioUm/ExercicioUm/obj/Debug/net9.0/ExercicioUm.csproj.CoreCompileInputs.cache
+/home/vinicius-mendonca/dev/entendendo_api/exercicio_01/ExercicioUm/ExercicioUm/obj/Debug/net9.0/ExercicioUm.dll
+/home/vinicius-mendonca/dev/entendendo_api/exercicio_01/ExercicioUm/ExercicioUm/obj/Debug/net9.0/refint/ExercicioUm.dll
+/home/vinicius-mendonca/dev/entendendo_api/exercicio_01/ExercicioUm/ExercicioUm/obj/Debug/net9.0/ExercicioUm.pdb
+/home/vinicius-mendonca/dev/entendendo_api/exercicio_01/ExercicioUm/ExercicioUm/obj/Debug/net9.0/ExercicioUm.genruntimeconfig.cache
+/home/vinicius-mendonca/dev/entendendo_api/exercicio_01/ExercicioUm/ExercicioUm/obj/Debug/net9.0/ref/ExercicioUm.dll
